@@ -1,0 +1,20 @@
+# Environments
+venv/
+env/
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Data (Essential to ignore the big training CSV)
+Data/sentiment140.csv
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Streamlit local config
+.streamlit/config.toml
